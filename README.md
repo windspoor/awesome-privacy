@@ -1483,6 +1483,7 @@ Odysee website contains some trackers and is a heavy site. You can use these alt
 ## Utilities
 - [Deskreen](https://github.com/pavlobu/deskreen) - Turn any device into a secondary screen for your computer.
 - [Loggit](https://loggit.net) - Simple and Encrypted Life Tracking & Logging.
+- [HardwareTest](https://hardwaretest.org) - Privacy-friendly hardware diagnostic suite (Mouse,Keyboard,Gamepad,Screen,Audio,Mouse polling rate) with no data collection.
 
 [Back to top 🔝](#contents)
 
